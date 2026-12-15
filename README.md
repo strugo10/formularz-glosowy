@@ -1,13 +1,13 @@
 # Formularz głosowy (prototyp)
 
-Aktualna wersja: **v10**
+Aktualna wersja: **v11**
 
 Adres do otwarcia w Edge na telefonie (zawsze prowadzi do aktualnej wersji):
 
 https://strugo10.github.io/formularz-glosowy/
 
-Bezpośrednio wersja v10:
+Bezpośrednio wersja v11:
 
-https://strugo10.github.io/formularz-glosowy/formularz-as-niewidomy-jednoplikowy-v10.html
+https://strugo10.github.io/formularz-glosowy/formularz-as-niewidomy-jednoplikowy-v11.html
 
 Repozytorium jest publiczne. Logi wysłane z formularza przez przycisk „Wyślij logi na GitHub” są widoczne w zakładce Issues.
