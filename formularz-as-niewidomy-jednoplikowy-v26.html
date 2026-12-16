@@ -2165,7 +2165,7 @@ th, td { border: 1px solid #888; padding: .4rem .6rem; text-align: left; vertica
       if (oczekuje) { cofnijPodglad(); oczekuje = null; }
       if (wartoscPola(bk)) zapiszPole(bk, '');
       faza = 'pytania';
-      return pytaj(Usunięto wybór. );
+      return pytaj(`Usunięto wybór. ${tekstPytania()}`);
     }
     if (oczekuje) {
       cofnijPodglad();
